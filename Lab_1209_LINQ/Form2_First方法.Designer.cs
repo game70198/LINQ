@@ -102,7 +102,7 @@
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(200, 75);
             this.button4.TabIndex = 6;
-            this.button4.Text = "button4";
+            this.button4.Text = "btn4 \r\n宣告函式";
             this.button4.UseVisualStyleBackColor = true;
             this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
@@ -128,8 +128,9 @@
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(200, 75);
             this.button5.TabIndex = 8;
-            this.button5.Text = "button5";
+            this.button5.Text = "btn\r\n Func<>";
             this.button5.UseVisualStyleBackColor = true;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
             // textBox6
             // 
@@ -145,8 +146,9 @@
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(200, 75);
             this.button6.TabIndex = 10;
-            this.button6.Text = "button6";
+            this.button6.Text = "bt6\r\n()=>{}";
             this.button6.UseVisualStyleBackColor = true;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
             // Form2_First方法
             // 

@@ -48,7 +48,7 @@ namespace Lab_1209_LINQ
         // 一個函式 回傳 bool 接收 int
         private bool Cat(int bee)
         {
-            if(bee > 7)
+            if(bee >11)
             {
                 return true;
             }
@@ -63,6 +63,31 @@ namespace Lab_1209_LINQ
             //---->看到中文 ->函式 ->在外宣告函式 ->Func<int , bool> ->回傳值和參數
             int[] apple = { 5, 6, 7, 8, 9, 10, 11, 12 };
             textBox4.Text = apple.First(     Cat     ).ToString();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            int[] apple = { 5, 6, 7, 8, 9, 10, 11, 12 };
+            //1.因為bee>11 會產生bool 所以直接拿去return
+            //Func<int, bool> x = (int bee) => {return bee > 11;};
+
+            //2. int bee的 int可以不寫，因為 Func<>有寫
+            //Func<int, bool> x = (bee) => { return bee > 11; };
+
+            //3.JS 的箭頭函式 可以拿掉 ( )因為只有一個參數，C#跟他一樣
+            //Func<int, bool> x = bee=> { return bee > 11; };
+
+            //4.JS 的箭頭函式 可以拿掉 {return} 因為只做一件事C#跟他一樣
+            Func<int, bool> x = bee =>bee > 11;
+            textBox5.Text = apple.First(x).ToString();
+
+
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            int[] apple = { 5, 6, 7, 8, 9, 10, 11, 12 };
+            textBox6.Text = apple.First(x => x > 11).ToString();
         }
     }
 }
